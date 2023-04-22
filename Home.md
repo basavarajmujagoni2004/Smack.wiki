@@ -1,1 +1,1 @@
-Welcome to the Smack wiki!
+|name|Bhaskar|
